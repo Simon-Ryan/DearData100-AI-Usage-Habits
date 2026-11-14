@@ -1,0 +1,13 @@
+Observation Class Plan
+class Observation {String tool; String category; 
+int duration;
+int usefullness;
+
+float x;
+float y; 
+
+void display()
+{
+}
+
+}
